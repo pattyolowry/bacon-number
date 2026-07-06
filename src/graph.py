@@ -65,7 +65,7 @@ class Graph:
         
         
     #====== Internal helper functions ======#
-    def _find(self, v: int, w: int) -> Edge | None:
+    def _find(self, v: int, w: int) -> Edge:
         curr: Edge = self.edges[v]
         while (curr.next and curr.next.vertex < w):
             curr = curr.next
@@ -90,7 +90,7 @@ class Graph:
     def _add_actor(self, actor: str) -> int:
         # Adds vertex for actor and returns index of the actor
         idx = self.actor_indexes.get(actor.lower(), None)
-        if not idx:
+        if idx is None:
             idx = len(self.vertices)
             new_vertex = Vertex(actor, "actor")
             self.vertices.append(new_vertex)
@@ -101,7 +101,7 @@ class Graph:
     def _add_movie(self, movie: str) -> int:
         # Adds vertex for movie and returns index of the movie
         idx = self.movie_indexes.get(movie.lower(), None)
-        if not idx:
+        if idx is None:
             idx = len(self.vertices)
             new_vertex = Vertex(movie, "movie")
             self.vertices.append(new_vertex)
