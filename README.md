@@ -1,5 +1,12 @@
 ## Changelog
 
+### 2026-07-06
+
+- Patrick
+  - Added the CLI menu to allow a user to select a menu option and input two actors
+  - <img width="539" height="229" alt="image" src="https://github.com/user-attachments/assets/af00b2b6-9ef4-431a-b6b3-9232cebe33bf" />
+
+
 ### 2026-06-27
 
 - Patrick
