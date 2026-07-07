@@ -66,14 +66,14 @@ def find_actor_connection(graph: Graph) -> None:
     while True:
         actor1 = input().strip()
         actor1 = graph.get_actor_index(actor1)
-        if actor1:
+        if actor1 is not None:
             break
         print("Actor not found, please input a different name: ", end="")
     print("Second actor: ", end="")
     while True:
         actor2 = input().strip()
         actor2 = graph.get_actor_index(actor2)
-        if actor2:
+        if actor2 is not None:
             break
         print("Actor not found, please input a different name: ", end="")
     print()
