@@ -1,5 +1,13 @@
 ## Changelog
 
+### 2026-07-07
+
+- Brandon
+  - Added bidirectional BFS to find the shortest connection between two actors (src/bidirectional_bfs.py)
+  - Added a benchmark that compares search algorithms by average nodes explored and runtime (src/benchmark.py)
+  - Wired both into the CLI menu, and fixed a lookup bug that rejected the actor stored at index 0
+  - Added tests for bidirectional BFS and a script to chart the benchmark results
+
 ### 2026-07-06
 
 - Patrick
