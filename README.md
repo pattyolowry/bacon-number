@@ -1,3 +1,52 @@
+# Six Degrees of Kevin Bacon
+
+Find the shortest connection between two actors (the "Bacon number"), and compare plain
+BFS against bidirectional BFS on a large actor and movie graph.
+
+## How to Run
+
+Requirements: Python 3. The program uses only the Python standard library, so there is
+nothing to install to run it.
+
+From the repository root, run:
+
+```
+python3 src/main.py
+```
+
+Then choose a menu option:
+
+- `[1]` Find the connection between two actors. Enter two actor names when prompted (for
+  example `Kevin Bacon` and `Tom Hanks`). It prints the chain of movies that connects
+  them, their Bacon number, the algorithm used, the number of nodes explored, and the
+  search time.
+- `[2]` Run the benchmark that compares BFS and bidirectional BFS over random actor pairs.
+  It prints the average nodes explored and the average time for each algorithm.
+- `[3]` Exit.
+
+## Running the Tests
+
+```
+python3 tests/test_bfs.py
+python3 tests/test_bidirectional_bfs.py
+```
+
+## Regenerating the Benchmark Charts
+
+The charts in the report can be regenerated (this step needs matplotlib, which is used
+only for the charts, not for the program itself):
+
+```
+python3 make_chart.py
+```
+
+## Team
+
+Six Degrees (Group 8): Brandon Alvarez (@Brandon-Alvarez-03), Jessalyn Escobar
+(@jessalynescob), Patrick Lowry (@pattyolowry).
+
+---
+
 ## Changelog
 
 ### 2026-07-07
