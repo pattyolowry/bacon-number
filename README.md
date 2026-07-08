@@ -7,6 +7,7 @@
   - Added a benchmark that compares search algorithms by average nodes explored and runtime (src/benchmark.py)
   - Wired both into the CLI menu, and fixed a lookup bug that rejected the actor stored at index 0
   - Added tests for bidirectional BFS and a script to chart the benchmark results
+  - Ran the head to head now that plain BFS is in and saved the comparison charts (resources/images/benchmark_nodes.png and benchmark_time.png). Over 1000 random pairs, BFS explored about 36,330 nodes at 167 ms while bidirectional BFS explored about 226 nodes at 2.3 ms.
 
 ### 2026-07-06
 
